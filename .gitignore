@@ -1,0 +1,9 @@
+# Notas internas del asistente
+contexto.md
+# Generados
+__pycache__/
+.DS_Store
+muestras/
+*.log
+venv/
+modelos/

@@ -1,0 +1,5 @@
+# Versiones con las que se probó (02/12/2026, Python 3.12, macOS en M1 Pro)
+mlx-audio==0.6.9
+mlx==0.32.5
+huggingface_hub>=1.0
+numpy

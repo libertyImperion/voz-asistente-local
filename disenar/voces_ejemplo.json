@@ -1,0 +1,36 @@
+{
+  "A_mayordomo_sereno": {
+    "descripcion": "A refined, calm adult male voice in his forties, a deep and warm baritone, speaking neutral Latin American Spanish with precise diction. Composed, polite and slightly formal, like a loyal butler. Smooth, fluent delivery at a natural brisk pace, with subtle, confident intonation. Clean studio recording, no effects.",
+    "semilla": 7
+  },
+  "B_elegante_seco": {
+    "descripcion": "An elegant, sophisticated middle-aged male voice, low and resonant, neutral Latin American Spanish. Crisp articulation, courteous and understated with a touch of dry wit. Calm and efficient, never rushed but fluent and quick. Expressive yet controlled intonation. Clean close-mic studio sound.",
+    "semilla": 7
+  },
+  "C_asistente_grave": {
+    "descripcion": "A deep, velvety bass-baritone male voice, mature, serene and reassuring. The tone of a highly capable personal assistant: articulate, efficient and calm under pressure. Neutral Latin American Spanish accent, medium-fast fluent pace, natural rises and falls in pitch. Clean studio recording.",
+    "semilla": 7
+  },
+  "D_locutor_mexicano": {
+    "descripcion": "A middle-aged male narrator with a low, rich and resonant voice, neutral Mexican Spanish accent. Sophisticated, courteous and composed, with clear, polished diction and a smooth, fluent rhythm. Warm but formal, quietly confident. Professional dubbing studio quality, no effects.",
+    "semilla": 7
+  },
+  "E_locutor_agil": {
+    "descripcion": "A middle-aged male narrator with a clear baritone voice of medium-low pitch, not overly deep, neutral Latin American Spanish accent. Sophisticated, courteous and composed, with polished diction. Brisk, efficient and fluent pace with only brief pauses between sentences. Warm but formal, quietly confident. Professional dubbing studio quality, no effects.",
+    "semilla": 11
+  },
+  "F_asistente_agil": {
+    "descripcion": "A mature male voice, a smooth baritone of medium-low pitch, serene and reassuring. The tone of a highly capable personal assistant: articulate, efficient and calm under pressure. Neutral Latin American Spanish accent. Quick, fluent delivery with short pauses and natural rises and falls in pitch. Clean studio recording.",
+    "semilla": 11
+  },
+  "G_asistente_ironico": {
+    "descripcion": "An adult male AI assistant voice in his mid-forties, a clear medium-low baritone, calm, polished and courteous with a subtle hint of dry humor. Neutral Latin American Spanish. Quick, fluent, efficient delivery with brief pauses and natural, expressive intonation. Clean studio sound, no effects.",
+    "semilla": 11,
+    "nota": "Es la voz 1 (voces/voz1.wav): la elegida y la que se usa por defecto."
+  },
+  "H_locutor_mexicano_v2": {
+    "descripcion": "A middle-aged male narrator with a low, rich and resonant voice, neutral Mexican Spanish accent. Sophisticated, courteous and composed, with clear, polished diction and a smooth, fluent rhythm. Warm but formal, quietly confident. Professional dubbing studio quality, no effects.",
+    "semilla": 11,
+    "nota": "Misma descripción que D con otra semilla: muestra cuánto cambia la voz solo con la semilla."
+  }
+}
